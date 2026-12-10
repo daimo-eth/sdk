@@ -1477,6 +1477,8 @@ function renderExchangePage(
       node={node}
       platform={ctx.platform}
       exchangeUrl={entry.exchangeUrl}
+      lightningInvoice={entry.lightningInvoice}
+      amountUsd={entry.amountUsd}
       waitingMessage={entry.waitingMessage}
       waitingInstructions={entry.waitingInstructions}
       expiresAt={entry.expiresAt}

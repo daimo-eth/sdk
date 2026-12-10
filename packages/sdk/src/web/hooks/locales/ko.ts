@@ -85,6 +85,10 @@ export const ko: typeof en = {
   continueTo: "",
   toCompleteYourDeposit: "에서 입금을 완료하세요",
   open: "열기",
+  cashAppPayAmount: (amount: string) => `Cash App으로 ${amount} 결제`,
+  cashAppPasteInvoice: "Cash App에서 비트코인을 열고 보내기를 누른 다음 인보이스를 붙여넣으세요.",
+  cashAppScanInvoice: "Cash App에서 이 QR 코드를 스캔하세요.",
+  copyLightningInvoice: "라이트닝 인보이스 복사",
   refreshInvoice: "새로고침",
 
   // SelectAmountPage

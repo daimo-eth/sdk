@@ -86,6 +86,10 @@ export const pt: typeof en = {
   continueTo: "Continuar para",
   toCompleteYourDeposit: "para concluir seu depósito",
   open: "Abrir",
+  cashAppPayAmount: (amount: string) => `Pague ${amount} com o Cash App`,
+  cashAppPasteInvoice: "Abra Bitcoin no Cash App, toque em Enviar e cole a fatura.",
+  cashAppScanInvoice: "Escaneie este código QR dentro do Cash App.",
+  copyLightningInvoice: "Copiar fatura Lightning",
   refreshInvoice: "Atualizar",
 
   // SelectAmountPage

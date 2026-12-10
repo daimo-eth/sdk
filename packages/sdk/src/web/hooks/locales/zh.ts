@@ -80,6 +80,10 @@ export const zh: typeof en = {
   continueTo: "前往",
   toCompleteYourDeposit: "以完成充值",
   open: "打开",
+  cashAppPayAmount: (amount: string) => `使用 Cash App 支付 ${amount}`,
+  cashAppPasteInvoice: "在 Cash App 中打开比特币，轻点发送，然后粘贴发票。",
+  cashAppScanInvoice: "请在 Cash App 内扫描此二维码。",
+  copyLightningInvoice: "复制闪电网络发票",
   refreshInvoice: "刷新",
 
   // SelectAmountPage
