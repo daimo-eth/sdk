@@ -85,6 +85,10 @@ export const en = {
   continueTo: "Continue to",
   toCompleteYourDeposit: "to complete your deposit",
   open: "Open",
+  cashAppPayAmount: (amount: string) => `Pay ${amount} with Cash App`,
+  cashAppPasteInvoice: "Open Bitcoin in Cash App, tap Send, and paste the invoice.",
+  cashAppScanInvoice: "Scan this QR code inside Cash App.",
+  copyLightningInvoice: "Copy Lightning invoice",
   refreshInvoice: "Refresh",
 
   // SelectAmountPage

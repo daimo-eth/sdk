@@ -86,6 +86,10 @@ export const ja: typeof en = {
   continueTo: "",
   toCompleteYourDeposit: "で入金を完了してください",
   open: "開く",
+  cashAppPayAmount: (amount: string) => `Cash App で ${amount} を支払う`,
+  cashAppPasteInvoice: "Cash App でビットコインを開き、送金をタップしてインボイスを貼り付けます。",
+  cashAppScanInvoice: "Cash App 内でこの QR コードをスキャンしてください。",
+  copyLightningInvoice: "Lightning インボイスをコピー",
   refreshInvoice: "更新",
 
   // SelectAmountPage

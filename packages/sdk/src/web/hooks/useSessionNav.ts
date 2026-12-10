@@ -346,6 +346,7 @@ export function useSessionNav(
             {
               ...top,
               exchangeUrl: result.exchange!.url,
+              lightningInvoice: result.exchange!.lightningInvoice,
               waitingMessage: result.exchange!.waitingMessage,
               waitingInstructions: result.exchange!.waitingInstructions,
               expiresAt: result.exchange!.expiresAt,
@@ -1056,6 +1057,7 @@ export function useSessionNav(
           {
             ...top,
             exchangeUrl: undefined,
+            lightningInvoice: undefined,
             expiresAt: undefined,
             error: undefined,
           },

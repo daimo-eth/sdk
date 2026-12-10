@@ -57,6 +57,7 @@ export type NavEntry =
   | ({
       type: "exchange-page";
       nodeId: string;
+      lightningInvoice?: string;
       exchangeUrl?: string;
       waitingMessage?: string;
       waitingInstructions?: WaitingInstruction[];
