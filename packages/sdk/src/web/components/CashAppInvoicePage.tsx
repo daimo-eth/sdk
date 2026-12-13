@@ -3,8 +3,9 @@ import { useCopyToClipboard } from "../hooks/useCopyToClipboard.js";
 import { isDesktop, type DaimoPlatform } from "../platform.js";
 import { PrimaryButton } from "./buttons.js";
 import { CopyIcon } from "./icons.js";
+import { PaymentInstructions } from "./PaymentInstructions.js";
 import { QRCode } from "./QRCode.js";
-import { CenteredContent, PageHeader, PageLogo } from "./shared.js";
+import { CenteredContent, PageHeader, PageLogo, TextInput } from "./shared.js";
 
 type CashAppInvoicePageProps = {
   invoice?: string;
@@ -40,18 +41,18 @@ export function CashAppInvoicePage({
         ) : (
           icon && <PageLogo icon={icon} alt="Cash App" baseUrl={baseUrl} />
         )}
-        <p className="daimo-text-center daimo-font-semibold">
-          {t.cashAppPayAmount(`$${amountUsd.toFixed(2)}`)}
-        </p>
-        <p className="daimo-text-center daimo-max-w-xs daimo-text-sm daimo-text-[var(--daimo-text-secondary)]">
-          {desktop ? t.cashAppScanInvoice : t.cashAppPasteInvoice}
-        </p>
+        <PaymentInstructions
+          instructions={[
+            { emphasis: t.cashAppPayAmount(`$${amountUsd.toFixed(2)}`) },
+            { text: desktop ? t.cashAppScanInvoice : t.cashAppPasteInvoice },
+          ]}
+        />
         {!desktop && (
           <>
             {invoice && (
-              <input
+              <TextInput
                 aria-label={t.copyLightningInvoice}
-                className="daimo-w-full daimo-max-w-xs daimo-truncate daimo-rounded-lg daimo-border daimo-border-[var(--daimo-border)] daimo-bg-transparent daimo-p-2 daimo-font-mono daimo-text-sm"
+                className="daimo-truncate daimo-font-mono"
                 readOnly
                 value={invoice}
                 onFocus={(event) => event.currentTarget.select()}
